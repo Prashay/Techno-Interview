@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why not just a bigger prompt, or fine-tuning? · Techno</title>
+<meta name="description" content="Why not just a bigger prompt, or fine-tuning? — Advanced AI &amp; LLMs interview question with answer and follow-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<link rel="stylesheet" href="../css/techno.css"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg"><link rel="alternate icon" href="../images/favicon.ico">
+<script>try{var d=document.documentElement,t=localStorage.getItem('techno-theme'),s=localStorage.getItem('techno-skin');if(t)d.setAttribute('data-theme',t);if(s&&s!='classic')d.setAttribute('data-skin',s)}catch(e){}</script><link rel="stylesheet" href="../css/skins.css?v=skins-20261228">
+</head><body data-root="../" data-qid="why-not-just-a-bigger-prompt-or-fine-tuning" data-track="ai">
+<script src="../js/sprite.js"></script>
+<header class="appbar"><div class="wrap"><a class="brand" href="../"><span class="brand-mark" style="background:#6366f1"><svg viewBox="0 0 24 24" fill="#fff"><rect x="4" y="5" width="16" height="3.6" rx="1"/><rect x="10.2" y="8.6" width="3.6" height="10.4" rx="1"/><circle cx="17.8" cy="17.2" r="2.3" opacity=".85"/></svg></span><span>Techno <span style="font-weight:400;opacity:.68">Interview</span></span></a><nav class="nav" id="nav" aria-label="Main"><a href="../" style="--c:var(--c1)" title="Home"><span class="ni"><svg class="i"><use href="#i-home"/></svg></span><span class="nl">Home</span></a><a href="../topics" style="--c:var(--c2)" title="Topics" class="on" aria-current="page"><span class="ni"><svg class="i"><use href="#i-grid"/></svg></span><span class="nl">Topics</span></a><a href="../experiences" style="--c:var(--c3)" title="Experiences"><span class="ni"><svg class="i"><use href="#i-building"/></svg></span><span class="nl">Experiences</span></a><a href="../jd-prep" style="--c:var(--c5)" title="JD Prep"><span class="ni"><svg class="i"><use href="#i-doc"/></svg></span><span class="nl">JD Prep</span></a><a href="../resume-prep" style="--c:var(--c4)" title="Resume"><span class="ni"><svg class="i"><use href="#i-pen"/></svg></span><span class="nl">Resume</span></a><a href="../behavioural" style="--c:var(--c6)" title="Behavioural"><span class="ni"><svg class="i"><use href="#i-users"/></svg></span><span class="nl">Behavioural</span></a><a href="../ai-prep" style="--c:var(--c6)" title="AI Mock"><span class="ni"><svg class="i"><use href="#i-spark"/></svg></span><span class="nl">AI Mock</span></a><a href="../plans" style="--c:var(--c2)" title="Plans"><span class="ni"><svg class="i"><use href="#i-route"/></svg></span><span class="nl">Plans</span></a><a href="../about" style="--c:var(--c1)" title="About"><span class="ni"><svg class="i"><use href="#i-user"/></svg></span><span class="nl">About</span></a></nav><span class="streak" title="Study streak (days)"><svg class="i"><use href="#i-flame"/></svg><span data-streak>0</span></span><button class="kbar" type="button" data-search><svg class="i"><use href="#i-search"/></svg>Search questions <span class="kbd">Ctrl K</span></button><button class="theme-btn" type="button" data-theme-toggle aria-label="Toggle light or dark"><svg class="i sm"><use href="#i-moon"/></svg></button><button class="menu-btn" type="button" data-menu aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-grid"/></svg></button></div></header>
+<main class="wrap"><section class="view"><div class="qd"><article>
+<div class="crumbs"><svg class="i sm"><use href="#i-spark"/></svg><a href="../topics#ai">AI &amp; LLMs</a><svg class="i sm"><use href="#i-chev"/></svg><span>What RAG is and why we need it</span></div>
+<h1>Why not just a bigger prompt, or fine-tuning?</h1>
+<div class="qmeta"><span class="lv s">ADVANCED</span><span class="tag">What RAG is and why we need it</span></div>
+
+<div class="block"><span class="eyebrow">Answer</span><div class="prose"><p><strong>"Just paste all documents into the prompt" (long context):</strong>
+- Some models read 200,000 tokens or more. That is about 300 pages.
+- But a company has 1 million pages, not 300.
+- You pay for every token, on <strong>every</strong> question. 200,000 tokens × 50,000 questions a day is 10 billion tokens a day.
+- Long prompts are slow. The first word can take many seconds.
+- Models often miss facts in the middle of a very long prompt ("lost in the middle").
+- Long context is great for <strong>one</strong> big document ("summarize this contract"). It is not a search engine.</p>
+<p><strong>"Fine-tune the model on our documents":</strong>
+- <em>Fine-tuning</em> means training the model a bit more on your own examples. It changes the model's weights (its internal numbers). See ai-inference-training.md.
+- It teaches <strong>style and format</strong> well. It teaches <strong>facts</strong> badly. The model may still mix up facts.
+- Every document change needs a new training run.
+- You cannot cite a source. You cannot remove one document easily.
+- You cannot apply "this user may not see this document" inside the weights.</p></div></div>
+<div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-chat"/></svg>Next in this cluster</span><div class="next"><a href="rag-vs-fine-tuning-vs-long-context"><svg class="i"><use href="#i-msg-q"/></svg><span>RAG vs fine-tuning vs long context</span><span class="lv s">ADV</span></a></div></div>
+</article>
+<aside class="aside">
+<div class="panel actions"><button class="btn primary" type="button" data-mark="done"><svg class="i"><use href="#i-check"/></svg>I can explain this</button><button class="btn" type="button" data-mark="review"><svg class="i"><use href="#i-bookmark"/></svg>Review later</button><button class="btn" type="button" data-jarvis><svg class="i"><use href="#i-mic"/></svg>Practise with Jarvis</button></div>
+<div class="panel"><div class="kv"><span><svg class="i sm"><use href="#i-layers"/></svg>Track</span><span>AI &amp; LLMs</span></div><div class="kv"><span><svg class="i sm"><use href="#i-target"/></svg>Level</span><span>Advanced</span></div><div class="kv"><span><svg class="i sm"><use href="#i-git"/></svg>Versions</span><span>1</span></div></div>
+</aside></div></section></main>
+<footer><div class="wrap">Techno · interview preparation</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../js/techno.js" defer></script>
+</body></html>

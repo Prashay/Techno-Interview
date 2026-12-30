@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 Common Ports Worth Knowing · Techno</title>
+<meta name="description" content="18 Common Ports Worth Knowing — Intermediate APIs &amp; web interview question with answer and follow-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/techno.css"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg"><link rel="alternate icon" href="../images/favicon.ico">
+<script>try{var d=document.documentElement,t=localStorage.getItem('techno-theme'),s=localStorage.getItem('techno-skin');if(t)d.setAttribute('data-theme',t);if(s&&s!='classic')d.setAttribute('data-skin',s)}catch(e){}</script><link rel="stylesheet" href="../css/skins.css?v=skins-20261228">
+</head><body data-root="../" data-qid="18-common-ports-worth-knowing" data-track="apis">
+<script src="../js/sprite.js"></script>
+<header class="appbar"><div class="wrap"><a class="brand" href="../"><span class="brand-mark" style="background:#6366f1"><svg viewBox="0 0 24 24" fill="#fff"><rect x="4" y="5" width="16" height="3.6" rx="1"/><rect x="10.2" y="8.6" width="3.6" height="10.4" rx="1"/><circle cx="17.8" cy="17.2" r="2.3" opacity=".85"/></svg></span><span>Techno <span style="font-weight:400;opacity:.68">Interview</span></span></a><nav class="nav" id="nav" aria-label="Main"><a href="../" style="--c:var(--c1)" title="Home"><span class="ni"><svg class="i"><use href="#i-home"/></svg></span><span class="nl">Home</span></a><a href="../topics" style="--c:var(--c2)" title="Topics" class="on" aria-current="page"><span class="ni"><svg class="i"><use href="#i-grid"/></svg></span><span class="nl">Topics</span></a><a href="../experiences" style="--c:var(--c3)" title="Experiences"><span class="ni"><svg class="i"><use href="#i-building"/></svg></span><span class="nl">Experiences</span></a><a href="../jd-prep" style="--c:var(--c5)" title="JD Prep"><span class="ni"><svg class="i"><use href="#i-doc"/></svg></span><span class="nl">JD Prep</span></a><a href="../resume-prep" style="--c:var(--c4)" title="Resume"><span class="ni"><svg class="i"><use href="#i-pen"/></svg></span><span class="nl">Resume</span></a><a href="../behavioural" style="--c:var(--c6)" title="Behavioural"><span class="ni"><svg class="i"><use href="#i-users"/></svg></span><span class="nl">Behavioural</span></a><a href="../ai-prep" style="--c:var(--c6)" title="AI Mock"><span class="ni"><svg class="i"><use href="#i-spark"/></svg></span><span class="nl">AI Mock</span></a><a href="../plans" style="--c:var(--c2)" title="Plans"><span class="ni"><svg class="i"><use href="#i-route"/></svg></span><span class="nl">Plans</span></a><a href="../about" style="--c:var(--c1)" title="About"><span class="ni"><svg class="i"><use href="#i-user"/></svg></span><span class="nl">About</span></a></nav><span class="streak" title="Study streak (days)"><svg class="i"><use href="#i-flame"/></svg><span data-streak>0</span></span><button class="kbar" type="button" data-search><svg class="i"><use href="#i-search"/></svg>Search questions <span class="kbd">Ctrl K</span></button><button class="theme-btn" type="button" data-theme-toggle aria-label="Toggle light or dark"><svg class="i sm"><use href="#i-moon"/></svg></button><button class="menu-btn" type="button" data-menu aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-grid"/></svg></button></div></header>
+<main class="wrap"><section class="view"><div class="qd"><article>
+<div class="crumbs"><svg class="i sm"><use href="#i-plug"/></svg><a href="../topics#apis">APIs &amp; web</a><svg class="i sm"><use href="#i-chev"/></svg><span>API and Web Development</span></div>
+<h1>18 Common Ports Worth Knowing</h1>
+<div class="qmeta"><span class="lv m">INTERMEDIATE</span><span class="tag">API and Web Development</span></div>
+
+<div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-network"/></svg>Reworked diagram</span><figure class="glass-fig"><button type="button" class="glass-zoom" aria-label="Open diagram full screen"><img class="dia own" src="../local-media/reworked/18-common-ports-worth-knowing.webp" alt="18 Common Ports Worth Knowing diagram" loading="lazy"></button></figure></div><div id="localExtra" hidden></div><div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-network"/></svg>Diagram</span><figure class="mmd techno-dia"><pre class="mermaid">flowchart TB
+  subgraph WEB[&quot;fa:fa-globe Web&quot;]
+    direction LR
+    p80[&quot;fa:fa-globe 80 · HTTP&quot;] ~~~ p443[&quot;fa:fa-lock 443 · HTTPS&quot;] ~~~ p53[&quot;fa:fa-globe 53 · DNS&quot;]
+  end
+  subgraph REMOTE[&quot;fa:fa-file-lines Remote access &amp; files&quot;]
+    direction LR
+    p21[&quot;21 · FTP&quot;] ~~~ p22[&quot;fa:fa-lock 22 · SSH&quot;] ~~~ p23[&quot;23 · Telnet&quot;] ~~~ p3389[&quot;3389 · RDP&quot;] ~~~ p445[&quot;445 · SMB&quot;]
+  end
+  subgraph MAIL[&quot;fa:fa-envelope Mail&quot;]
+    direction LR
+    p25[&quot;fa:fa-envelope 25 · SMTP&quot;] ~~~ p110[&quot;110 · POP3&quot;] ~~~ p143[&quot;fa:fa-envelope 143 · IMAP&quot;]
+  end
+  subgraph NETS[&quot;fa:fa-server Network services&quot;]
+    direction LR
+    p67[&quot;fa:fa-server 67 · DHCP server&quot;] ~~~ p68[&quot;fa:fa-user 68 · DHCP client&quot;] ~~~ p123[&quot;123 · NTP&quot;] ~~~ p139[&quot;139 · NetBIOS&quot;]
+  end
+  subgraph DB[&quot;fa:fa-database Databases&quot;]
+    direction LR
+    p1521[&quot;fa:fa-database 1521 · Oracle&quot;] ~~~ p3306[&quot;fa:fa-database 3306 · MySQL&quot;] ~~~ p5432[&quot;fa:fa-database 5432 · PostgreSQL&quot;]
+  end
+  WEB ~~~ REMOTE ~~~ MAIL ~~~ NETS ~~~ DB
+  classDef frontend fill:#22D3EE22,stroke:#22D3EE,stroke-width:1.6px
+  class p80,p53,p68 frontend
+  classDef backend fill:#34D39922,stroke:#34D399,stroke-width:1.6px
+  class p67 backend
+  classDef data fill:#A78BFA26,stroke:#A78BFA,stroke-width:1.6px
+  class p1521,p3306,p5432 data
+  classDef security fill:#FB718524,stroke:#FB7185,stroke-width:1.6px
+  class p443,p22 security
+  classDef messaging fill:#FB923C24,stroke:#FB923C,stroke-width:1.6px
+  class p25,p143 messaging</pre></figure><div class="dia-legend"><span class="lg-item"><i style="--lc:#22D3EE"></i>Client / UI</span><span class="lg-item"><i style="--lc:#34D399"></i>Service / compute</span><span class="lg-item"><i style="--lc:#A78BFA"></i>Data / storage</span><span class="lg-item"><i style="--lc:#FB7185"></i>Security</span><span class="lg-item"><i style="--lc:#FB923C"></i>Messaging / events</span></div></div><div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-target"/></svg>Key points to cover</span><div class="say guide"><span class="tile" style="--c:var(--c5)"><svg class="i"><use href="#i-target"/></svg></span><div><p>Open with one line on what <b>18 Common Ports Worth Knowing</b> is and why it matters, then walk through these points:</p><ol><li><b>Web</b> — 80 · HTTP, 443 · HTTPS, 53 · DNS</li><li><b>Remote access &amp; files</b> — 21 · FTP, 22 · SSH, 23 · Telnet, 3389 · RDP, 445 · SMB</li><li><b>Mail</b> — 25 · SMTP, 110 · POP3, 143 · IMAP</li><li><b>Network services</b> — 67 · DHCP server, 68 · DHCP client, 123 · NTP, 139 · NetBIOS</li><li><b>Databases</b> — 1521 · Oracle, 3306 · MySQL, 5432 · PostgreSQL</li></ol></div></div></div><div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-bulb"/></svg>How to answer</span><div class="say guide"><span class="tile" style="--c:var(--c6)"><svg class="i"><use href="#i-bulb"/></svg></span><div><p>Cover <b>18 Common Ports Worth Knowing</b> in a short, structured answer.</p><ol><li>Start with a one-line summary.</li><li>Explain how it works or why it matters.</li><li>Give an example from code or a project you worked on.</li><li>Mention one trade-off, pitfall or best practice.</li></ol><button class="btn" type="button" data-jarvis style="margin-top:6px"><svg class="i"><use href="#i-mic"/></svg>Practise it with Jarvis</button></div></div></div><div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-git"/></svg>Related answers</span><div class="next"><a href="hibernate-6-and-7-changes-worth-knowing"><svg class="i"><use href="#i-check"/></svg><span>Hibernate 6 and 7 changes worth knowing</span><span class="lv m">INT</span></a></div></div><script src="../local-media/q/18-common-ports-worth-knowing.js" onerror="this.remove()"></script>
+<div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-chat"/></svg>Next in this cluster</span><div class="next"><a href="what-are-the-differences-between-wan-lan-pan-and-man"><svg class="i"><use href="#i-msg-q"/></svg><span>What are the differences between WAN, LAN, PAN and MAN?</span><span class="lv j">BEG</span></a><a href="how-does-javascript-work"><svg class="i"><use href="#i-msg-q"/></svg><span>How does Javascript Work?</span><span class="lv m">INT</span></a><a href="8-tips-for-efficient-api-design"><svg class="i"><use href="#i-msg-q"/></svg><span>8 Tips for Efficient API Design</span><span class="lv m">INT</span></a></div></div>
+</article>
+<aside class="aside">
+<div class="panel actions"><button class="btn primary" type="button" data-mark="done"><svg class="i"><use href="#i-check"/></svg>I can explain this</button><button class="btn" type="button" data-mark="review"><svg class="i"><use href="#i-bookmark"/></svg>Review later</button><button class="btn" type="button" data-jarvis><svg class="i"><use href="#i-mic"/></svg>Practise with Jarvis</button></div>
+<div class="panel"><div class="kv"><span><svg class="i sm"><use href="#i-layers"/></svg>Track</span><span>APIs &amp; web</span></div><div class="kv"><span><svg class="i sm"><use href="#i-target"/></svg>Level</span><span>Intermediate</span></div><div class="kv"><span><svg class="i sm"><use href="#i-git"/></svg>Versions</span><span>1</span></div></div>
+</aside></div></section></main>
+<footer><div class="wrap">Techno · interview preparation</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../js/techno.js" defer></script>
+</body></html>

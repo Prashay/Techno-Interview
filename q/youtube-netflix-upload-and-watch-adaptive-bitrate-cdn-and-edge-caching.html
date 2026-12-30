@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube / Netflix (upload and watch): Adaptive bitrate, CDN and edge caching · Techno</title>
+<meta name="description" content="YouTube / Netflix (upload and watch): Adaptive bitrate, CDN and edge caching — Advanced System design interview question with answer and follow-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/techno.css"><link rel="icon" type="image/svg+xml" href="../images/favicon.svg"><link rel="alternate icon" href="../images/favicon.ico">
+<script>try{var d=document.documentElement,t=localStorage.getItem('techno-theme'),s=localStorage.getItem('techno-skin');if(t)d.setAttribute('data-theme',t);if(s&&s!='classic')d.setAttribute('data-skin',s)}catch(e){}</script><link rel="stylesheet" href="../css/skins.css?v=skins-20261228">
+</head><body data-root="../" data-qid="youtube-netflix-upload-and-watch-adaptive-bitrate-cdn-and-edge-caching" data-track="system-design">
+<script src="../js/sprite.js"></script>
+<header class="appbar"><div class="wrap"><a class="brand" href="../"><span class="brand-mark" style="background:#6366f1"><svg viewBox="0 0 24 24" fill="#fff"><rect x="4" y="5" width="16" height="3.6" rx="1"/><rect x="10.2" y="8.6" width="3.6" height="10.4" rx="1"/><circle cx="17.8" cy="17.2" r="2.3" opacity=".85"/></svg></span><span>Techno <span style="font-weight:400;opacity:.68">Interview</span></span></a><nav class="nav" id="nav" aria-label="Main"><a href="../" style="--c:var(--c1)" title="Home"><span class="ni"><svg class="i"><use href="#i-home"/></svg></span><span class="nl">Home</span></a><a href="../topics" style="--c:var(--c2)" title="Topics" class="on" aria-current="page"><span class="ni"><svg class="i"><use href="#i-grid"/></svg></span><span class="nl">Topics</span></a><a href="../experiences" style="--c:var(--c3)" title="Experiences"><span class="ni"><svg class="i"><use href="#i-building"/></svg></span><span class="nl">Experiences</span></a><a href="../jd-prep" style="--c:var(--c5)" title="JD Prep"><span class="ni"><svg class="i"><use href="#i-doc"/></svg></span><span class="nl">JD Prep</span></a><a href="../resume-prep" style="--c:var(--c4)" title="Resume"><span class="ni"><svg class="i"><use href="#i-pen"/></svg></span><span class="nl">Resume</span></a><a href="../behavioural" style="--c:var(--c6)" title="Behavioural"><span class="ni"><svg class="i"><use href="#i-users"/></svg></span><span class="nl">Behavioural</span></a><a href="../ai-prep" style="--c:var(--c6)" title="AI Mock"><span class="ni"><svg class="i"><use href="#i-spark"/></svg></span><span class="nl">AI Mock</span></a><a href="../plans" style="--c:var(--c2)" title="Plans"><span class="ni"><svg class="i"><use href="#i-route"/></svg></span><span class="nl">Plans</span></a><a href="../about" style="--c:var(--c1)" title="About"><span class="ni"><svg class="i"><use href="#i-user"/></svg></span><span class="nl">About</span></a></nav><span class="streak" title="Study streak (days)"><svg class="i"><use href="#i-flame"/></svg><span data-streak>0</span></span><button class="kbar" type="button" data-search><svg class="i"><use href="#i-search"/></svg>Search questions <span class="kbd">Ctrl K</span></button><button class="theme-btn" type="button" data-theme-toggle aria-label="Toggle light or dark"><svg class="i sm"><use href="#i-moon"/></svg></button><button class="menu-btn" type="button" data-menu aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-grid"/></svg></button></div></header>
+<main class="wrap"><section class="view"><div class="qd"><article>
+<div class="crumbs"><svg class="i sm"><use href="#i-network"/></svg><a href="../topics#system-design">System design</a><svg class="i sm"><use href="#i-chev"/></svg><span>HLD case studies</span></div>
+<h1>YouTube / Netflix (upload and watch): Adaptive bitrate, CDN and edge caching</h1>
+<div class="qmeta"><span class="lv s">ADVANCED</span><span class="tag">HLD case studies</span></div>
+
+<div class="block"><span class="eyebrow">Answer</span><div class="prose"><p>The player basics are in Video streaming basics.
+Here we say what the CDN caches and how.</p>
+<p><strong>What gets cached:</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Changes?</th>
+<th>Cache time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segment (<code>720p/seg_17.ts</code>)</td>
+<td>Never</td>
+<td>Very long (1 year). The name never changes.</td>
+</tr>
+<tr>
+<td>Quality playlist (<code>720p/index.m3u8</code>)</td>
+<td>No, for a finished video</td>
+<td>Long</td>
+</tr>
+<tr>
+<td>Master playlist (<code>master.m3u8</code>)</td>
+<td>Only if we add a new quality</td>
+<td>Hours, or use a versioned name</td>
+</tr>
+<tr>
+<td>Metadata API (<code>GET /videos/{id}</code>)</td>
+<td>Yes (views, title)</td>
+<td>Not at the CDN; Redis for a few seconds</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Layers of cache:</strong></p>
+<figure class="mmd"><pre class="mermaid">flowchart LR
+    P[&quot;Player&quot;] --&gt; E[&quot;Edge cache in the city or inside the ISP&quot;]
+    E --&gt;|&quot;miss&quot;| SH[&quot;Origin shield (one per region)&quot;]
+    SH --&gt;|&quot;miss&quot;| B[&quot;Blob storage (origin)&quot;]
+</pre></figure>
+<ul>
+<li><strong>Edge:</strong> close to the user, maybe inside the user's ISP.</li>
+<li><strong>Origin shield:</strong> a middle cache. Without it, 1,000 edges missing the same segment would hit storage 1,000 times. With it, storage sees 1 request.</li>
+<li><strong>Popular videos are pushed ahead of time</strong> to edges at night, when the network is quiet. The long tail (rarely watched videos) is pulled on first request.</li>
+<li><strong>Real world:</strong> Netflix runs its own CDN, called Open Connect. It places cache boxes (Open Connect Appliances) inside ISP networks and at internet exchange points, free for the ISP. It works with over a thousand ISPs this way (<a href="https://openconnect.netflix.com/en/">Netflix Open Connect</a>).</li>
+<li>See also CDN.</li>
+</ul>
+<p><strong>Fast start (time to first frame):</strong></p>
+<ul>
+<li>Start with a low quality (360p) and a small first segment.</li>
+<li>Return the manifest URL inside the metadata response. That saves one round trip.</li>
+<li>The player then moves up in quality after it measures the speed.</li>
+</ul></div></div>
+<div class="block"><span class="eyebrow"><svg class="i sm"><use href="#i-chat"/></svg>Next in this cluster</span><div class="next"><a href="youtube-netflix-upload-and-watch-view-counts-at-scale"><svg class="i"><use href="#i-msg-q"/></svg><span>YouTube / Netflix (upload and watch): View counts at scale</span><span class="lv s">ADV</span></a></div></div>
+</article>
+<aside class="aside">
+<div class="panel actions"><button class="btn primary" type="button" data-mark="done"><svg class="i"><use href="#i-check"/></svg>I can explain this</button><button class="btn" type="button" data-mark="review"><svg class="i"><use href="#i-bookmark"/></svg>Review later</button><button class="btn" type="button" data-jarvis><svg class="i"><use href="#i-mic"/></svg>Practise with Jarvis</button></div>
+<div class="panel"><div class="kv"><span><svg class="i sm"><use href="#i-layers"/></svg>Track</span><span>System design</span></div><div class="kv"><span><svg class="i sm"><use href="#i-target"/></svg>Level</span><span>Advanced</span></div><div class="kv"><span><svg class="i sm"><use href="#i-git"/></svg>Versions</span><span>1</span></div></div>
+</aside></div></section></main>
+<footer><div class="wrap">Techno · interview preparation</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../js/techno.js" defer></script>
+</body></html>

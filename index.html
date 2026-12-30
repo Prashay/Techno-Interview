@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Techno · Interview preparation</title>
+<meta name="description" content="Prepare for Java, Spring, system design, AI and behavioural interviews by topic, job description, resume or real experiences.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/techno.css?v=hero-red-graphite-20261207">
+<link rel="stylesheet" href="css/learning.css?v=learning-mode-20261207">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="alternate icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="manifest" href="images/site.webmanifest">
+<script>try{var d=document.documentElement,t=localStorage.getItem('techno-theme'),s=localStorage.getItem('techno-skin');if(t)d.setAttribute('data-theme',t);if(s&&s!='classic')d.setAttribute('data-skin',s)}catch(e){}</script><link rel="stylesheet" href="css/skins.css?v=skins-20261228"><link rel="stylesheet" href="css/home-cards.css?v=cards-20261228b">
+</head>
+<body data-root="" data-page="home">
+<svg width="0" height="0" style="position:absolute" class="sprite" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9.5 13h6M9.5 17h4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2 2 0 0 1 0 4H16"/><path d="M8 2.5c0 1.5 1 1.5 1 3M12 2.5c0 1.5 1 1.5 1 3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 5c0 9-5 15-14 15"/><path d="M5 19l8-8"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></symbol>
+  <symbol id="i-boxes" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="M11 7h4a2 2 0 0 1 2 2v4"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></symbol>
+  <symbol id="i-shapes" viewBox="0 0 24 24"><circle cx="7" cy="7" r="4"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="m17 3 4 7h-8z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 8.5 4.75 4.75 0 0 1 17.5 18z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"/><path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.6-5.5 6.5-5.5s5.5 2 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.7.7 3 2.5 3.5 5.2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5 1 1 1.5 2 1.5 3 1-2 1.5-5 1.5-8z"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h8"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m14 6 4 4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-msg-q" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9a2 2 0 1 1 2.5 1.9c-.3.1-.5.4-.5.7v.4M12 14v.2"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="9" r="2"/><path d="M6 7v10M18 11c0 4-6 3-12 6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+</svg>
+<header class="appbar"><div class="wrap"><a class="brand" href="./"><span class="brand-mark" style="background:#6366f1"><svg viewBox="0 0 24 24" fill="#fff"><rect x="4" y="5" width="16" height="3.6" rx="1"/><rect x="10.2" y="8.6" width="3.6" height="10.4" rx="1"/><circle cx="17.8" cy="17.2" r="2.3" opacity=".85"/></svg></span><span>Techno <span style="font-weight:400;opacity:.68">Interview</span></span></a><nav class="nav" id="nav" aria-label="Main"><a href="./" style="--c:var(--c1)" title="Home" class="on" aria-current="page"><span class="ni"><svg class="i"><use href="#i-home"/></svg></span><span class="nl">Home</span></a><a href="topics" style="--c:var(--c2)" title="Topics"><span class="ni"><svg class="i"><use href="#i-grid"/></svg></span><span class="nl">Topics</span></a><a href="experiences" style="--c:var(--c3)" title="Experiences"><span class="ni"><svg class="i"><use href="#i-building"/></svg></span><span class="nl">Experiences</span></a><a href="jd-prep" style="--c:var(--c5)" title="JD Prep"><span class="ni"><svg class="i"><use href="#i-doc"/></svg></span><span class="nl">JD Prep</span></a><a href="resume-prep" style="--c:var(--c4)" title="Resume"><span class="ni"><svg class="i"><use href="#i-pen"/></svg></span><span class="nl">Resume</span></a><a href="behavioural" style="--c:var(--c6)" title="Behavioural"><span class="ni"><svg class="i"><use href="#i-users"/></svg></span><span class="nl">Behavioural</span></a><a href="ai-prep" style="--c:var(--c6)" title="AI Mock"><span class="ni"><svg class="i"><use href="#i-spark"/></svg></span><span class="nl">AI Mock</span></a><a href="plans" style="--c:var(--c2)" title="Plans"><span class="ni"><svg class="i"><use href="#i-route"/></svg></span><span class="nl">Plans</span></a><a href="about" style="--c:var(--c1)" title="About"><span class="ni"><svg class="i"><use href="#i-user"/></svg></span><span class="nl">About</span></a></nav><span class="streak" title="Study streak (days)"><svg class="i"><use href="#i-flame"/></svg><span data-streak>0</span></span><button class="kbar" type="button" data-search><svg class="i"><use href="#i-search"/></svg>Search questions <span class="kbd">Ctrl K</span></button><button class="theme-btn" type="button" data-theme-toggle aria-label="Toggle light or dark"><svg class="i sm"><use href="#i-moon"/></svg></button><button class="menu-btn" type="button" data-menu aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-grid"/></svg></button></div></header>
+<main class="wrap">
+<section class="view" id="v-home">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Java · Spring · System design · AI · Behavioural</div>
+      <h1 style="margin-top:14px">Prepare for the interview <em>you actually have</em>, not a generic one.</h1>
+      <p class="lede">Start from a topic, a job description, your resume, or what other candidates were asked. 4,559 interview questions (5,670 entries; repeats kept as Version 1, 2, 3…), grouped into 425 topic clusters and tagged Beginner, Intermediate or Advanced, with the follow-ups interviewers ask next.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="jd-prep"><svg class="i"><use href="#i-doc"/></svg>Paste a job description</a>
+        <a class="btn" href="topics"><svg class="i"><use href="#i-grid"/></svg>Browse topics</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="tile" style="--c:var(--c1)"><svg class="i"><use href="#i-msg-q"/></svg></span><div><b class="tnum">4,559</b><span>questions</span></div></div>
+        <div class="stat"><span class="tile" style="--c:var(--c2)"><svg class="i"><use href="#i-layers"/></svg></span><div><b class="tnum">425</b><span>topic clusters</span></div></div>
+        <div class="stat"><span class="tile" style="--c:var(--c5)"><svg class="i"><use href="#i-network"/></svg></span><div><b class="tnum">380+</b><span>system design topics</span></div></div>
+        <div class="stat"><span class="tile" style="--c:var(--c3)"><svg class="i"><use href="#i-building"/></svg></span><div><b class="tnum">5</b><span>ways to prepare</span></div></div>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="float f1"><span class="tile" style="--c:var(--c3)"><svg class="i"><use href="#i-flame"/></svg></span><div>12-day streak<small>keep it going</small></div></div>
+      <div class="float f2"><span class="tile" style="--c:var(--c2)"><svg class="i"><use href="#i-check"/></svg></span><div>Kafka track<small>mastered</small></div></div>
+      <div class="float f3"><span class="tile" style="--c:var(--c6)"><svg class="i"><use href="#i-trophy"/></svg></span><div>Mock score 8.4 / 10<small>Spring · Senior</small></div></div>
+      <div class="panel qcard dark-glass" id="demoCard">
+        <div class="qtop"><span class="tag">Q-262</span><span class="tag">HashMap</span><span class="lv m">INTERMEDIATE</span><svg class="i" style="margin-left:auto;color:var(--subtle)"><use href="#i-bookmark"/></svg></div>
+        <div class="q">How is HashMap structured internally?</div>
+        <div class="levels" role="tablist">
+          <button type="button" data-l="j">Beginner</button>
+          <button type="button" data-l="m" class="on">Intermediate</button>
+          <button type="button" data-l="s">Advanced</button>
+        </div>
+        <div class="ans" id="demoAns"></div>
+        <svg viewBox="0 0 340 92" style="display:block;width:100%;height:auto;margin-top:12px" role="img" aria-label="HashMap bucket array with a chained bucket that turns into a tree">
+          <text class="il-tm" x="0" y="10">table[16]</text>
+          <g>
+            <rect class="il-s2 il-ln" x="0" y="18" width="26" height="22" rx="4"/><rect class="il-s2 il-ln" x="30" y="18" width="26" height="22" rx="4"/>
+            <rect class="il-as" x="60" y="18" width="26" height="22" rx="4"/><rect class="nofill il-ast" x="60" y="18" width="26" height="22" rx="4" stroke-width="1.2"/>
+            <rect class="il-s2 il-ln" x="90" y="18" width="26" height="22" rx="4"/><rect class="il-s2 il-ln" x="120" y="18" width="26" height="22" rx="4"/>
+            <rect class="il-as" x="150" y="18" width="26" height="22" rx="4"/><rect class="nofill il-ast" x="150" y="18" width="26" height="22" rx="4" stroke-width="1.2"/>
+            <rect class="il-s2 il-ln" x="180" y="18" width="26" height="22" rx="4"/>
+            <text class="il-tm" x="212" y="33">…</text>
+          </g>
+          <path class="il-ln nofill" d="M73 40v12" /><rect class="il-a" x="62" y="52" width="22" height="14" rx="3"/><path class="il-ln nofill" d="M73 66v6"/><rect class="il-a" x="62" y="72" width="22" height="14" rx="3" opacity=".6"/>
+          <text class="il-tm" x="92" y="64">list</text>
+          <path class="il-ln nofill" d="M163 40v8"/><circle class="il-ok" cx="163" cy="54" r="6"/><path class="il-ln nofill" d="M159 59l-8 10M167 59l8 10"/><circle class="il-ok" cx="150" cy="74" r="5" opacity=".75"/><circle class="il-ok" cx="176" cy="74" r="5" opacity=".75"/>
+          <text class="il-tm" x="190" y="64">tree when ≥ 8</text>
+        </svg>
+        <div class="followups">They may ask next
+          <div><svg class="i sm"><use href="#i-chev"/></svg>What happens when 8 entries land in one bucket?</div>
+          <div><svg class="i sm"><use href="#i-chev"/></svg>Why must keys be immutable?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><div class="eyebrow">Four ways in</div><h2 style="margin-top:6px">Pick how you want to prepare</h2></div></div>
+    <div class="modes">
+      <a class="mode" href="topics">
+        <div class="art"><svg viewBox="0 0 220 96" aria-hidden="true">
+          <rect class="il-s il-ln" x="18" y="12" width="56" height="34" rx="6"/><rect class="il-s3" x="26" y="34" width="40" height="4" rx="2"/><rect class="il-a" x="26" y="34" width="34" height="4" rx="2"/><rect class="il-s3" x="26" y="20" width="22" height="5" rx="2.5"/>
+          <rect class="il-s il-ln" x="82" y="12" width="56" height="34" rx="6"/><rect class="il-s3" x="90" y="34" width="40" height="4" rx="2"/><rect class="il-a" x="90" y="34" width="18" height="4" rx="2"/><rect class="il-s3" x="90" y="20" width="28" height="5" rx="2.5"/>
+          <rect class="il-s il-ln" x="146" y="12" width="56" height="34" rx="6"/><rect class="il-s3" x="154" y="34" width="40" height="4" rx="2"/><rect class="il-s3" x="154" y="20" width="18" height="5" rx="2.5"/>
+          <rect class="il-s il-ln" x="18" y="52" width="56" height="34" rx="6"/><circle class="il-ok" cx="62" cy="62" r="6"/><path d="m59 62 2 2 4-4" stroke="#fff" stroke-width="1.6" fill="none"/><rect class="il-s3" x="26" y="74" width="40" height="4" rx="2"/><rect class="il-ok" x="26" y="74" width="40" height="4" rx="2"/>
+          <rect class="il-as" x="82" y="52" width="56" height="34" rx="6"/><rect class="nofill il-ast" x="82" y="52" width="56" height="34" rx="6" stroke-width="1.2"/><rect class="il-s3" x="90" y="74" width="40" height="4" rx="2"/><rect class="il-a" x="90" y="74" width="26" height="4" rx="2"/>
+          <rect class="il-s il-ln" x="146" y="52" width="56" height="34" rx="6"/><rect class="il-s3" x="154" y="74" width="40" height="4" rx="2"/><rect class="il-a" x="154" y="74" width="8" height="4" rx="2"/>
+        </svg></div>
+        <div class="mh"><svg class="i"><use href="#i-grid"/></svg><h3>By topic</h3></div>
+        <p>16 tracks from Core Java to AI agents. Track progress per question and mark items to review.</p><span class="go">Browse tracks <svg class="i sm"><use href="#i-arrow"/></svg></span></a>
+      <a class="mode" href="jd-prep">
+        <div class="art"><svg viewBox="0 0 220 96" aria-hidden="true">
+          <rect class="il-s il-ln" x="18" y="8" width="74" height="80" rx="6"/>
+          <rect class="il-s3" x="28" y="18" width="40" height="5" rx="2.5"/>
+          <rect class="il-as" x="26" y="30" width="58" height="9" rx="2"/><rect class="il-s3" x="28" y="32" width="50" height="4" rx="2"/>
+          <rect class="il-s3" x="28" y="45" width="44" height="4" rx="2"/>
+          <rect class="il-as" x="26" y="53" width="58" height="9" rx="2"/><rect class="il-s3" x="28" y="55" width="36" height="4" rx="2"/>
+          <rect class="il-s3" x="28" y="68" width="52" height="4" rx="2"/><rect class="il-s3" x="28" y="77" width="30" height="4" rx="2"/>
+          <path class="il-ln nofill" d="M98 48h22" stroke-dasharray="3 3"/><path class="il-ln nofill" d="m116 44 4 4-4 4"/>
+          <rect class="il-okf" x="128" y="16" width="70" height="18" rx="9"/><text class="il-tm" x="140" y="29" style="fill:var(--ok)">Spring ✓</text>
+          <rect class="il-as" x="128" y="39" width="62" height="18" rx="9"/><text class="il-tc" x="140" y="52">Kafka</text>
+          <rect class="il-as" x="128" y="62" width="86" height="18" rx="9"/><text class="il-tc" x="140" y="75">Kubernetes</text>
+        </svg></div>
+        <div class="mh"><svg class="i"><use href="#i-doc"/></svg><h3>By job description</h3></div>
+        <p>Paste a JD. We pull out the skills, weight them, and plan the days you have left.</p><span class="go">Analyse a JD <svg class="i sm"><use href="#i-arrow"/></svg></span></a>
+      <a class="mode" href="resume-prep">
+        <div class="art"><svg viewBox="0 0 220 96" aria-hidden="true">
+          <rect class="il-s il-ln" x="18" y="10" width="90" height="76" rx="6"/>
+          <circle class="il-s3" cx="36" cy="28" r="9"/><circle class="il-lnf" cx="36" cy="25" r="3.5"/><path class="il-lnf" d="M29 34a7 5 0 0 1 14 0z"/>
+          <rect class="il-s3" x="52" y="22" width="44" height="5" rx="2.5"/><rect class="il-s3" x="52" y="31" width="28" height="4" rx="2"/>
+          <rect class="il-s3" x="28" y="48" width="70" height="4" rx="2"/><rect class="il-as" x="26" y="56" width="74" height="9" rx="2"/><rect class="il-s3" x="28" y="58" width="58" height="4" rx="2"/><rect class="il-s3" x="28" y="72" width="64" height="4" rx="2"/>
+          <path class="il-ln nofill" d="M100 60c18 0 20-28 36-28" stroke-dasharray="3 3"/>
+          <rect class="il-a" x="136" y="18" width="78" height="26" rx="8"/><text class="il-tw" x="175" y="35" text-anchor="middle" style="font-size:11px">How? Why?</text>
+          <rect class="il-s il-ln" x="140" y="52" width="74" height="22" rx="8"/><text class="il-tm" x="177" y="67" text-anchor="middle">Trade-off?</text>
+        </svg></div>
+        <div class="mh"><svg class="i"><use href="#i-user"/></svg><h3>By your resume</h3></div>
+        <p>Every claim on your resume becomes a question. Practise defending "cut latency by 40%".</p><span class="go">Check my resume <svg class="i sm"><use href="#i-arrow"/></svg></span></a>
+      <a class="mode" href="experiences">
+        <div class="art"><svg viewBox="0 0 220 96" aria-hidden="true">
+          <path class="il-ln nofill" d="M30 46h160" stroke-width="2"/><path class="nofill il-ast" d="M30 46h105" stroke-width="2"/>
+          <circle class="il-a" cx="30" cy="46" r="10"/><path d="m25.5 46 3 3 6-6" stroke="#fff" stroke-width="1.8" fill="none"/>
+          <circle class="il-a" cx="83" cy="46" r="10"/><path d="m78.5 46 3 3 6-6" stroke="#fff" stroke-width="1.8" fill="none"/>
+          <circle class="il-s" cx="136" cy="46" r="10"/><circle class="nofill il-ast" cx="136" cy="46" r="10" stroke-width="2"/><circle class="il-a" cx="136" cy="46" r="4"/>
+          <circle class="il-s il-ln" cx="190" cy="46" r="10"/>
+          <text class="il-tm" x="22" y="74">OA</text><text class="il-tm" x="74" y="74">LLD</text><text class="il-tm" x="126" y="74">HLD</text><text class="il-tm" x="182" y="74">HR</text>
+          <rect class="il-s il-ln" x="80" y="8" width="112" height="20" rx="6"/><text class="il-tm" x="136" y="22" text-anchor="middle">"design a feed"</text>
+        </svg></div>
+        <div class="mh"><svg class="i"><use href="#i-building"/></svg><h3>By experience</h3></div>
+        <p>Round-by-round reports from real interviews, each question linked to its answer.</p><span class="go">Read experiences <svg class="i sm"><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><div class="eyebrow">How it works</div><h2 style="margin-top:6px">From job post to offer in four steps</h2></div></div>
+    <div class="steps">
+      <div class="step"><span class="tile lg" style="--c:var(--c5)"><svg class="i"><use href="#i-doc"/></svg></span><span class="num">STEP 1</span><h4>Tell us the target</h4><p>Paste the JD or pick a company and level.</p></div>
+      <div class="step"><span class="tile lg" style="--c:var(--c3)"><svg class="i"><use href="#i-target"/></svg></span><span class="num">STEP 2</span><h4>See your gaps</h4><p>Skills matched against what you've already mastered.</p></div>
+      <div class="step"><span class="tile lg" style="--c:var(--c2)"><svg class="i"><use href="#i-msg-q"/></svg></span><span class="num">STEP 3</span><h4>Practise by depth</h4><p>Beginner to Advanced answers, follow-ups and code.</p></div>
+      <div class="step"><span class="tile lg" style="--c:var(--c6)"><svg class="i"><use href="#i-mic"/></svg></span><span class="num">STEP 4</span><h4>Rehearse aloud</h4><p>AI mock interview scores you and probes weak spots.</p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><div class="eyebrow">Tracks</div><h2 style="margin-top:6px">Everything an interview can cover</h2></div><div class="hc-head-r"><div class="hc-switch" role="radiogroup" aria-label="Layout"><button type="button" role="radio" data-cards="map" aria-checked="true"><svg class="i"><use href="#i-grid"/></svg>Map</button><button type="button" role="radio" data-cards="explorer" aria-checked="false"><svg class="i"><use href="#i-layers"/></svg>Explorer</button></div><a class="btn" href="topics"><svg class="i"><use href="#i-grid"/></svg>All topics</a></div></div>
+    <div class="grid g4" id="trackGrid"><p class="muted">Loading tracks…</p></div>
+  </div>
+
+  <div class="sec grid g2" style="gap:20px;align-items:start">
+    <div>
+      <div class="sec-head"><div><div class="eyebrow">Start here</div><h2 style="margin-top:6px">Top 20 to master first</h2></div></div>
+      <div class="panel" id="top20"><a class="trow" href="topics" data-find="How does HashMap work internally?"><span class="n">01</span><span>How does HashMap work internally?</span><span class="meta"><svg class="i sm"><use href="#i-cup"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Why doesn't @Transactional work with self-invocation?"><span class="n">02</span><span>Why doesn't @Transactional work with self-invocation?</span><span class="meta"><svg class="i sm"><use href="#i-leaf"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="Saga pattern"><span class="n">03</span><span>Saga pattern</span><span class="meta"><svg class="i sm"><use href="#i-boxes"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="Kafka message ordering"><span class="n">04</span><span>Kafka message ordering</span><span class="meta"><svg class="i sm"><use href="#i-boxes"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Design URL shortener"><span class="n">05</span><span>Design URL shortener</span><span class="meta"><svg class="i sm"><use href="#i-network"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="N+1 problem"><span class="n">06</span><span>N+1 problem</span><span class="meta"><svg class="i sm"><use href="#i-db"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Tell me about yourself"><span class="n">07</span><span>Tell me about yourself</span><span class="meta"><svg class="i sm"><use href="#i-users"/></svg><span class="lv j">BEG</span></span></a><a class="trow" href="topics" data-find="equals and hashCode contract"><span class="n">08</span><span>equals and hashCode contract</span><span class="meta"><svg class="i sm"><use href="#i-cup"/></svg><span class="lv j">BEG</span></span></a><a class="trow" href="topics" data-find="ConcurrentHashMap thread-safety"><span class="n">09</span><span>ConcurrentHashMap thread-safety</span><span class="meta"><svg class="i sm"><use href="#i-git"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="CompletableFuture thenCompose"><span class="n">10</span><span>CompletableFuture thenCompose</span><span class="meta"><svg class="i sm"><use href="#i-git"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Circuit Breaker pattern"><span class="n">11</span><span>Circuit Breaker pattern</span><span class="meta"><svg class="i sm"><use href="#i-boxes"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Spring Boot auto-configuration"><span class="n">12</span><span>Spring Boot auto-configuration</span><span class="meta"><svg class="i sm"><use href="#i-leaf"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Transaction isolation levels"><span class="n">13</span><span>Transaction isolation levels</span><span class="meta"><svg class="i sm"><use href="#i-db"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Database indexes B-tree"><span class="n">14</span><span>Database indexes B-tree</span><span class="meta"><svg class="i sm"><use href="#i-db"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Optimistic locking JPA"><span class="n">15</span><span>Optimistic locking JPA</span><span class="meta"><svg class="i sm"><use href="#i-db"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="Virtual Threads"><span class="n">16</span><span>Virtual Threads</span><span class="meta"><svg class="i sm"><use href="#i-git"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="Design rate limiter"><span class="n">17</span><span>Design rate limiter</span><span class="meta"><svg class="i sm"><use href="#i-network"/></svg><span class="lv s">ADV</span></span></a><a class="trow" href="topics" data-find="Kafka consumer group"><span class="n">18</span><span>Kafka consumer group</span><span class="meta"><svg class="i sm"><use href="#i-boxes"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="What is RAG"><span class="n">19</span><span>What is RAG</span><span class="meta"><svg class="i sm"><use href="#i-spark"/></svg><span class="lv m">INT</span></span></a><a class="trow" href="topics" data-find="Tell me about a time you failed"><span class="n">20</span><span>Tell me about a time you failed</span><span class="meta"><svg class="i sm"><use href="#i-users"/></svg><span class="lv j">BEG</span></span></a></div>
+    </div>
+    <div>
+      <div class="sec-head"><div><div class="eyebrow">Interview soon?</div><h2 style="margin-top:6px">Follow a plan</h2></div></div>
+      <div class="grid" id="planList" style="gap:10px">
+        <a class="panel planc" href="plans" style="--pc:var(--c4)"><span class="tile lg" style="--c:var(--c4)"><svg class="i"><use href="#i-zap"/></svg></span><div><h3>Day-before crash course</h3><p class="subs">Last-hour sheet, top 20 recap, 3 STAR stories, questions to ask.</p></div><span class="count">6 h</span></a>
+        <a class="panel planc" href="plans" style="--pc:var(--c3)"><span class="tile lg" style="--c:var(--c3)"><svg class="i"><use href="#i-cal"/></svg></span><div><h3>2-week sprint</h3><p class="subs">Java core, Spring, one design case per day, behavioural at weekends.</p></div><span class="count">14 d</span></a>
+        <a class="panel planc" href="plans" style="--pc:var(--c1)"><span class="tile lg" style="--c:var(--c1)"><svg class="i"><use href="#i-route"/></svg></span><div><h3>8-week deep plan</h3><p class="subs">System design, microservices, case studies, Java, Spring + LLD, cloud.</p><div class="bar" style="margin-top:8px"><i style="width:34%"></i></div></div><span class="count">56 d</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap foot">
+<span>Techno · interview preparation</span>
+<span><a href="about">About</a> · <a href="topics">All topics</a></span>
+</div></footer>
+<script src="js/techno.js?v=skins-20261228"></script>
+<script src="js/pages.js?v=cards-20261228b"></script>
+</body>
+</html>
